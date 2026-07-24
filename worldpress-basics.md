@@ -68,6 +68,71 @@ then: go back to world press to search html - title - content copied
 * footer widgets style - footer widgets
 
 ## page builder overview
+* typography: allow you to change the body fonts
+* add : **page builder plugin** elementor
+> that it allow you to customize the website according to your liking.
+
+<img width="228" height="137" alt="Screenshot 2026-07-24 at 16 30 11" src="https://github.com/user-attachments/assets/bebe0178-44a5-468f-8d91-956d6439838e" />
+
+<img width="122" height="38" alt="Screenshot 2026-07-24 at 16 31 17" src="https://github.com/user-attachments/assets/7fececfd-3dbb-42e7-ba55-6c7e5c5c38a7" />
+
+* hide the title or bar or spacing
+> title
+> content layout 100%
+
+<img width="718" height="434" alt="Screenshot 2026-07-24 at 16 35 32" src="https://github.com/user-attachments/assets/eab377c5-f631-485c-9074-67ee27e816ef" />
+
+## page builder basics
+
+> note: make sure in the ocean page stylings, you have set the title to be disabled.
+
+<img width="1105" height="768" alt="Screenshot 2026-07-24 at 16 44 21" src="https://github.com/user-attachments/assets/5c9893f3-2a47-4ac2-a5f1-1cc4ce368b00" />
+
+> note: general - content layout -100% full width
+> note:you need to add a container first and then you can add the element in it.
+
+<img width="817" height="350" alt="Screenshot 2026-07-24 at 18 36 13" src="https://github.com/user-attachments/assets/476c9112-7b43-40e6-a95a-ec10393476d0" />
+
+## containers and elements
+
+<img width="1253" height="642" alt="Screenshot 2026-07-24 at 18 51 00" src="https://github.com/user-attachments/assets/a9cf918b-c03c-4559-b7cd-af150bf03f44" />
+
+* heading 
+* note: when you add any elements, remember to edit the container: right click, because it decides the location of elements. 
+
+
+<img width="1313" height="597" alt="Screenshot 2026-07-24 at 18 53 35" src="https://github.com/user-attachments/assets/f72c7c75-29c7-4c1c-bbea-9c8fd333e73c" />
+
+<img width="291" height="686" alt="Screenshot 2026-07-24 at 18 53 54" src="https://github.com/user-attachments/assets/b480ac71-3132-40b8-85fa-4a1a9466485e" />
+
+* drag the container and edit it
+<img width="272" height="392" alt="Screenshot 2026-07-24 at 18 57 27" src="https://github.com/user-attachments/assets/bdaa1b83-2d6e-44cf-b243-6b03ae6099fe" />
+
+<img width="1047" height="716" alt="Screenshot 2026-07-24 at 18 59 48" src="https://github.com/user-attachments/assets/8073bb67-797c-4f8b-971f-8bd50c65492e" />
+
+* 1.direction
+<img width="259" height="94" alt="Screenshot 2026-07-24 at 19 01 57" src="https://github.com/user-attachments/assets/b7ec89d1-11b7-43e0-9467-05d43fb5f638" />
+
+* 2.then you can see those 3 elements in the same container
+
+<img width="1053" height="198" alt="Screenshot 2026-07-24 at 19 03 29" src="https://github.com/user-attachments/assets/bf44b3a7-0b62-43dd-8a71-ac86332810b8" />
+
+### creat a new layout elements design in the container
+* 1.add 2 sub containers in the big 1 container
+
+<img width="729" height="415" alt="Screenshot 2026-07-24 at 19 12 24" src="https://github.com/user-attachments/assets/fe3aa2b3-1d2d-4175-af88-2e59b1d5f172" />
+
+> 注意虚线内才是container
+<img width="1037" height="444" alt="Screenshot 2026-07-24 at 19 21 11" src="https://github.com/user-attachments/assets/085319aa-240d-40f7-915e-a6fd4c7c9d0f" />
+
+note: right click, you can duplicate the same container which you have been edited. for every sub-container, you even can change the directions inside.
+
+<img width="482" height="292" alt="Screenshot 2026-07-24 at 19 24 40" src="https://github.com/user-attachments/assets/8645d984-06d6-484f-8a1f-2c602b0754fd" />
+
+## elementor basic stylings
+
+
+
 
 
 
