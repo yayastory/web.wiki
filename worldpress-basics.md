@@ -131,6 +131,13 @@ note: right click, you can duplicate the same container which you have been edit
 
 ## elementor basic stylings
 
+添加一个container后，可以选择编辑 的direction，这样就可以横向插入container了
+
+<img width="1316" height="498" alt="Screenshot 2026-08-17 at 12 16 09" src="https://github.com/user-attachments/assets/90f264ae-1fe9-43e7-8f7a-0f5e0a59327c" />
+
+<img width="1327" height="512" alt="Screenshot 2026-08-17 at 12 17 31" src="https://github.com/user-attachments/assets/a9f051c9-435e-4929-87c5-553fc99b453a" />
+
+## basic styling in page builder
 
 
 
