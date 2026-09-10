@@ -138,6 +138,49 @@ note: right click, you can duplicate the same container which you have been edit
 <img width="1327" height="512" alt="Screenshot 2026-08-17 at 12 17 31" src="https://github.com/user-attachments/assets/a9f051c9-435e-4929-87c5-553fc99b453a" />
 
 ## basic styling in page builder
+### edit the heading
+you can just click it, then you will see the panel left side.
+
+### containers basic styling
+* height
+you can see that by the default the container has the height set to auto.
+* directions
+* justify content
+when you use the justify, then you need spacing, which means the min height should not be auto. then you can decide to put the content in the middle or bottom or left side.
+
+<img width="981" height="430" alt="Screenshot 2026-09-09 at 22 18 40" src="https://github.com/user-attachments/assets/2d032714-d43f-4c65-915c-4e254e832778" />
+
+
+* background color
+insider your container, you also can give color,.
+
+<img width="207" height="179" alt="Screenshot 2026-09-10 at 12 32 17" src="https://github.com/user-attachments/assets/7af92d9c-596a-4b3c-acf8-4c914a6b8774" />
+
+* backgound image
+
+<img width="141" height="298" alt="Screenshot 2026-09-10 at 12 33 59" src="https://github.com/user-attachments/assets/9fce8600-a41a-4a02-b790-13448ded751d" />
+
+<img width="874" height="358" alt="Screenshot 2026-09-10 at 12 34 19" src="https://github.com/user-attachments/assets/f30e2a8e-ab3d-4a46-a6fc-9938305cf8e4" />
+
+* background overlay
+that you can give on top of your image over there.
+go to you container - click style - background overlay 
+
+<img width="818" height="390" alt="Screenshot 2026-09-10 at 12 38 14" src="https://github.com/user-attachments/assets/f3da1bb4-1b46-4e29-a4c1-91b68ee0a027" />
+
+then you can also work with the opacity and you can control like should this black color be more prominent overlay or less prominent overlay. so when you increase it, then the text can be more visiable.
+
+* margins and paddings
+
+<img width="145" height="164" alt="Screenshot 2026-09-10 at 12 41 10" src="https://github.com/user-attachments/assets/f97e51c5-c7f6-4ce5-ab28-c442282ef038" />
+
+
+
+
+
+
+
+
 
 
 
