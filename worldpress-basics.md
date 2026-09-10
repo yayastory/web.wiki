@@ -174,9 +174,82 @@ then you can also work with the opacity and you can control like should this bla
 
 <img width="145" height="164" alt="Screenshot 2026-09-10 at 12 41 10" src="https://github.com/user-attachments/assets/f97e51c5-c7f6-4ce5-ab28-c442282ef038" />
 
+### elements basic stylings
+* content
+click then edit
+* alignment
+click - style - alignment
+* colors
+
+<img width="592" height="236" alt="Screenshot 2026-09-10 at 14 04 08" src="https://github.com/user-attachments/assets/f7af2419-221b-43d5-bfc0-a3679a797dbd" />
 
 
+* font size
 
+<img width="144" height="233" alt="Screenshot 2026-09-10 at 14 05 53" src="https://github.com/user-attachments/assets/7477b65b-ee25-4d62-b1ae-1cae68ddd9b6" />
+
+note: **fonts: open sans**
+
+## Elementor Advanced
+### margins and paddings
+give the spacing to the text iner the container
+edit the container - layout - min height is given - justy the content 
+
+<img width="554" height="299" alt="Screenshot 2026-09-10 at 14 18 08" src="https://github.com/user-attachments/assets/d519f2e7-f03a-43af-85d1-5be5f10ca687" />
+
+note: when you need to custom the spacing, which can be done with the margins and paddings. 
+
+<img width="548" height="409" alt="Screenshot 2026-09-10 at 14 21 00" src="https://github.com/user-attachments/assets/cd3668fc-6257-43bc-9e24-599d9c26cc5d" />
+
+to do: edit the heading - advanced - Border - Border type - solid - border width - so you can edit the spacing of the border
+
+<img width="148" height="41" alt="Screenshot 2026-09-10 at 14 24 45" src="https://github.com/user-attachments/assets/5693beef-f913-43f0-9200-f99343450e51" />
+
+<img width="809" height="190" alt="Screenshot 2026-09-10 at 14 25 33" src="https://github.com/user-attachments/assets/7cd17119-f1b9-48e4-ae91-d6743c7cb84a" />
+
+* padding
+
+<img width="789" height="157" alt="Screenshot 2026-09-10 at 14 26 16" src="https://github.com/user-attachments/assets/4df2343a-47ee-4b18-af82-862a34cbd6b9" />
+
+* margin
+ 
+<img width="839" height="182" alt="Screenshot 2026-09-10 at 14 27 41" src="https://github.com/user-attachments/assets/c5311fd6-b2d7-430b-a7f7-0acc8ba0931d" />
+
+note: margins and padding are used to create complex layouts and complex design.
+
+live eg:
+put 2 containers in one container, with one container i put one pic, another one i will just put heading , text editor
+
+<img width="871" height="253" alt="Screenshot 2026-09-10 at 14 31 29" src="https://github.com/user-attachments/assets/2b4b32ac-7bc8-46f6-b8d5-b57d044daf8e" />
+
+note:
+sometimes if you change the margin, but different containers don't change as well. like below:
+
+<img width="738" height="317" alt="Screenshot 2026-09-10 at 14 32 58" src="https://github.com/user-attachments/assets/0a26c8ee-e07e-44cc-8227-2d6f48e064ba" />
+
+when you don't want to give same spacing to the border, you can click the link values together, which means that if you add any value over here, it is going to be added to every side.
+
+<img width="877" height="399" alt="Screenshot 2026-09-10 at 14 34 10" src="https://github.com/user-attachments/assets/e15f7c47-8255-4b88-a830-99bf808f3dc6" />
+
+if you change the padding, the container won't be stratched.
+
+<img width="878" height="380" alt="Screenshot 2026-09-10 at 14 36 37" src="https://github.com/user-attachments/assets/257d79c1-e3f8-4b9d-ad14-228632d17f0d" />
+
+when you want to edit the iner container and the heading, when you increase the padding number, you can see how the content is changing.
+
+<img width="864" height="285" alt="Screenshot 2026-09-10 at 14 38 17" src="https://github.com/user-attachments/assets/748b81bb-69ac-4b42-9ec3-7ff83fa31b7c" />
+
+### Grid Containers
+
+<img width="613" height="281" alt="Screenshot 2026-09-10 at 14 59 08" src="https://github.com/user-attachments/assets/d722904e-9b19-436b-8a10-4598f4fbc323" />
+
+change the margin:
+
+<img width="757" height="231" alt="Screenshot 2026-09-10 at 15 00 52" src="https://github.com/user-attachments/assets/e63f5f43-3217-4242-8e78-32e7cc4a9e53" />
+
+change the gap:
+
+<img width="871" height="415" alt="Screenshot 2026-09-10 at 15 04 11" src="https://github.com/user-attachments/assets/343bf26e-4aa7-48f3-9472-c266f489555b" />
 
 
 
