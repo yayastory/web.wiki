@@ -15,6 +15,24 @@
 
 5.add plugin , per esampio, contact form
 
+## 0.更改权限
+htdocs 除了everyone only read， wp content和里面的plugin和theme这三个文件夹都要改。
+<img width="248" height="629" alt="Screenshot 2026-09-11 at 15 04 53" src="https://github.com/user-attachments/assets/956f0503-c076-411d-92e8-6ab12b5976ab" />
+
+localhost:8090/wp-admin/ 登陆进去
+
+<img width="834" height="658" alt="Screenshot 2026-09-11 at 15 08 26" src="https://github.com/user-attachments/assets/011024ba-4bc9-4afc-8c66-4716b4bbb6c0" />
+
+接下来需要创建database username和password 以及database title
+
+输入： localhost8080/phpmyadmin
+
+password: qwerty
+记得下面勾选check all
+
+<img width="579" height="561" alt="Screenshot 2026-09-11 at 15 14 49" src="https://github.com/user-attachments/assets/5c8ab78a-a84a-4a07-96b2-45056a136d5d" />
+
+
 
 ## 创建新用户
 localhost:8080/phpmyadmin
@@ -25,12 +43,13 @@ useraccount- add new user account
 
 go
 
-## 创建新database
+## 创建新database的名字
 
 1.new- give name - create
 
 <img width="667" height="449" alt="Screenshot 2026-09-11 at 14 40 21" src="https://github.com/user-attachments/assets/cda98221-4097-48c2-b102-ef8676b5adb2" />
 
+**database name：wptest2**
 2.go to configuration page to put info you just created.
 
 <img width="820" height="438" alt="Screenshot 2026-09-11 at 14 45 17" src="https://github.com/user-attachments/assets/36422327-9421-4779-9ab7-cafa7c4da1af" />
@@ -41,3 +60,11 @@ go
 
 <img width="707" height="463" alt="Screenshot 2026-09-11 at 14 48 04" src="https://github.com/user-attachments/assets/fcca1bd4-60ca-4cba-b546-cffa15fecb3d" />
 
+4.开始安装wp
+现在改成8099了
+localhost:8099/wp-admin/
+
+<img width="818" height="702" alt="Screenshot 2026-09-11 at 15 21 34" src="https://github.com/user-attachments/assets/db604682-c960-4a4b-acdc-2d9a67dc9b84" />
+
+**database name：wptest2**
+password: qwerty
