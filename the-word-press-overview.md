@@ -16,7 +16,7 @@
 5.add plugin , per esampio, contact form
 
 ## 0.更改权限
-htdocs 除了everyone only read， wp content和里面的plugin和theme这三个文件夹都要改。
+htdocs ， wp content和里面的plugin和theme这4个文件夹都要改成read and write
 <img width="248" height="629" alt="Screenshot 2026-09-11 at 15 04 53" src="https://github.com/user-attachments/assets/956f0503-c076-411d-92e8-6ab12b5976ab" />
 
 localhost:8090/wp-admin/ 登陆进去
@@ -67,4 +67,16 @@ localhost:8099/wp-admin/
 <img width="818" height="702" alt="Screenshot 2026-09-11 at 15 21 34" src="https://github.com/user-attachments/assets/db604682-c960-4a4b-acdc-2d9a67dc9b84" />
 
 **database name：wptest2**
+username：yaya2
 password: qwerty
+
+<img width="826" height="630" alt="Screenshot 2026-09-11 at 15 23 34" src="https://github.com/user-attachments/assets/1bac857b-ce56-4ca7-bf30-82721ebd0a8c" />
+
+最后run the installation
+
+## 创建网站名称以及网站登陆的用户名和密码
+网站名称 My trip in Sicily
+用户名yaya2
+密码 asdfgh
+
+<img width="771" height="683" alt="Screenshot 2026-09-11 at 15 51 00" src="https://github.com/user-attachments/assets/d43e5606-4dbe-4c14-9ced-722d48b017df" />
