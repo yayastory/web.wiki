@@ -80,3 +80,13 @@ password: qwerty
 密码 asdfgh
 
 <img width="771" height="683" alt="Screenshot 2026-09-11 at 15 51 00" src="https://github.com/user-attachments/assets/d43e5606-4dbe-4c14-9ced-722d48b017df" />
+
+# 面板 / appearance
+1.download theme / twenty nineteen
+
+<img width="862" height="294" alt="Screenshot 2026-09-12 at 11 36 00" src="https://github.com/user-attachments/assets/1dd27ac4-6224-4501-acdf-00932f2ffaf8" />
+
+2.download plugin
+for example > contact form 7, 
+
+<img width="478" height="239" alt="Screenshot 2026-09-12 at 11 38 52" src="https://github.com/user-attachments/assets/a221046e-0535-4ff7-a5d0-e4823c094dae" />
