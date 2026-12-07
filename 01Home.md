@@ -86,7 +86,7 @@ go to user account
 <img width="455" height="313" alt="Screenshot 2026-09-12 at 13 24 14" src="https://github.com/user-attachments/assets/782325f1-308e-4701-a3aa-91ff6746edb9" />
 
 **3.增加第86行 的define**
-define('FS_MERHOD'，'direct')；
+define('FS_METHOD'，'direct')；
 
 <img width="735" height="468" alt="Screenshot 2026-09-12 at 13 26 24" src="https://github.com/user-attachments/assets/49f11464-813e-4df7-b745-136d89475a33" />
 
