@@ -1,4 +1,11 @@
 Welcome to the web wiki!
+# download
+<img width="451" height="310" alt="Screenshot 2026-12-07 at 12 59 50" src="https://github.com/user-attachments/assets/9bbb34d5-46f2-4c0e-82d9-b545f81145ac" />
+
+<img width="719" height="715" alt="Screenshot 2026-12-07 at 13 24 58" src="https://github.com/user-attachments/assets/52ccaed1-3a63-45e7-b863-8c413090287d" />
+
+<img width="312" height="292" alt="Screenshot 2026-12-07 at 13 27 15" src="https://github.com/user-attachments/assets/680f89c6-cbdb-4ffd-8e10-db064f8dbb59" />
+记得同意权限。
 
 # start the sham server 
 
