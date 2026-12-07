@@ -55,7 +55,7 @@ also change the permission **htdoc** of **hp-content** - **plugin** and **theme*
 
 ## login the locahost admin setting
 地址栏里输入:localhost::8080/phpmyadmin
-user name: sicily
+user name: biting
 password: qwert
 
 <img width="1257" height="735" alt="Screenshot 2026-08-17 at 11 58 14" src="https://github.com/user-attachments/assets/ef7b86ed-2706-43bb-a2dd-4647ebef8baf" />
@@ -71,6 +71,12 @@ go to user account
 
 <img width="1045" height="396" alt="Screenshot 2026-08-17 at 11 58 54" src="https://github.com/user-attachments/assets/21f0eef4-88f6-4504-8cb6-7aefd8062eff" />
 
+另外，在admin界面里新增一个database name：wpp
+<img width="1025" height="435" alt="Screenshot 2026-12-07 at 15 47 02" src="https://github.com/user-attachments/assets/164a0ea5-3521-463b-9809-529c1342dffb" />
+
+在登陆界面同样写上 wpp才能登陆
+
+登陆：
 # bug fixed
 1.confidential
 <img width="311" height="359" alt="Screenshot 2026-09-12 at 13 23 19" src="https://github.com/user-attachments/assets/f112ee27-1bd5-47aa-aff1-4d06c01de9c8" />
